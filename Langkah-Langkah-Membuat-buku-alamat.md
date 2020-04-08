@@ -111,3 +111,6 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 ![17](https://user-images.githubusercontent.com/62318055/78810189-39622000-79f2-11ea-9c8c-10f37759e367.PNG)
 
 
+![18](https://user-images.githubusercontent.com/62318055/78810179-36672f80-79f2-11ea-8226-a02d24eb9fb7.PNG)
+
+### MEMBUAT API DENGAN MENGGUNAKAN CODEIGNITER
