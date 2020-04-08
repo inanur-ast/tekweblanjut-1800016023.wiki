@@ -63,5 +63,8 @@ dan juga import bawah tambahkan **MatMenuModule,**
 4. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html 
 untuk membuat data dengan kode seperti dibawah ini yaitu Nama, alamat, kota, provinsi, kodepos, nomer hp, dan email 
 
+![8](https://user-images.githubusercontent.com/62318055/78804632-96f26e80-79ea-11ea-81fd-17932ab1e98a.PNG)
+
+5. perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts
 
 
