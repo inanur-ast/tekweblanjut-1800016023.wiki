@@ -73,4 +73,11 @@ untuk membuat data dengan kode seperti dibawah ini yaitu Nama, alamat, kota, pro
 
 sehingga dialog penambahan alamat jika dicek hasilnya seperti dibawah ini.
 
+![hasil1](https://user-images.githubusercontent.com/62318055/78805264-665f0480-79eb-11ea-97b2-d009460d88ae.PNG)
+
+### DIALOG DETAIL ALAMAT
+1. Ketikan perintah **ng generate component detail-alamat** , Perintah tersebut akan membuat beberapa file secara otomatis dapat di cek di src/app dan sistem Angular juga menambahkan kode baru pada app.module.ts
+2. Tambahkan kode HTML pada detail-alamat-component.html 
+
+
 
