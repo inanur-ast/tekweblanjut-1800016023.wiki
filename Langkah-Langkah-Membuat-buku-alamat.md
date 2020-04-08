@@ -17,7 +17,7 @@ dan
 ![2](https://user-images.githubusercontent.com/62318055/78799099-ee411080-79e3-11ea-9207-2a771b1a82c7.PNG)
 
 **MEMBUAT DESAIN UI **
-**1. MEMBUAT TOOLBAR**
+### MEMBUAT TOOLBAR
 1. Tambahkan CSS pada file app.component.css dengan kode berikut ini:
 
 ![3](https://user-images.githubusercontent.com/62318055/78799990-18470280-79e5-11ea-8884-82d39cfe45b0.PNG)
@@ -34,9 +34,19 @@ dan pada bagian import bawah tambahkan **MatButtonModule,**
 **<button mat-button>Tambah Alamat</button>**
 **</mat-toolbar>**
 
-**### MEMBUAT CARD DAFTAR ALAMAT**
+### MEMBUAT CARD DAFTAR ALAMAT
 1. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 
 ![4](https://user-images.githubusercontent.com/62318055/78800821-19c4fa80-79e6-11ea-8d81-2ca11c0bddfd.PNG)
 
+![5](https://user-images.githubusercontent.com/62318055/78800888-32351500-79e6-11ea-8fe7-de6e136ddc1c.PNG)
 
+2. Kemudian pada app.component.html pada matListAvatar mengarah pada folder src/assets maka, masukkan gambar pada src/assets dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+3. lalu, tambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+
+### MEMBUAT LIST MENU
+untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. 
+1. buka app.module.ts kemudian tambahkan 
+**import{MatMenuModule} from '@angular/material/menu';**
+dan juga import bawah tambahkan **MatMenuModule,**
+2. Pada app.component.html tambahkan 
