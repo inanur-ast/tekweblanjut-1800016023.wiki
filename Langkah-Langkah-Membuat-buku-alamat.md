@@ -104,6 +104,8 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
 4. Lalu, tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. result true tersebut berarti pengguna menyetujui untuk emnghapus datanya tanpa disengaja.
 
+![16](https://user-images.githubusercontent.com/62318055/78809465-28fd7580-79f1-11ea-82d5-f81a6a6e6301.PNG)
 
+kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika ada keterangan "Menghapus data maka sudah berhasil. Jika dicek hasilnya seperti dibawah ini.
 
 
