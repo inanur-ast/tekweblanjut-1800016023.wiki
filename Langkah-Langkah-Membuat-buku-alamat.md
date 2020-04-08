@@ -19,3 +19,20 @@ dan
 **MEMBUAT DESAIN UI **
 **1. MEMBUAT TOOLBAR**
 1. Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+
+![3](https://user-images.githubusercontent.com/62318055/78799990-18470280-79e5-11ea-8884-82d39cfe45b0.PNG)
+
+2. Tambahkan modul komponen Button pada app.module.ts
+**import{MatButtonModule} from '@angular/material/button';**
+dan pada bagian import bawah tambahkan **MatButtonModule,**
+3. Tambahkan button pada app.component.html didalam Toolbar
+**<mat-toolbar color="primary">**
+**<span>**
+**Aplikasi Buku Alamat**
+**</span>**
+**<span class="spacer"></span>**
+**<button mat-button>Tambah Alamat</button>**
+**</mat-toolbar>**
+
+**### MEMBUAT CARD DAFTAR ALAMAT**
+1. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
