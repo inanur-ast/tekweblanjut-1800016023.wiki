@@ -57,3 +57,11 @@ dan juga import bawah tambahkan **MatMenuModule,**
 1. Membahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts , seperti sebelumnya.
 2. kemudian membuat desain dialog baru melalui CMD, ketikkan perintah **ng generate component tambah-alamat**. lalu Perintah tersebut akan membuat beberapa file secara otomatis dapat di cek di src/app dan sistem Angular juga menambahkan kode baru pada app.module.ts
 3. selanjutnya tambahkan pada atribut EntryComponents yang ada pada app.module.ts.
+
+![7](https://user-images.githubusercontent.com/62318055/78803989-d66c8b00-79e9-11ea-90e7-46c1735ac9a7.PNG)
+
+4. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html 
+untuk membuat data dengan kode seperti dibawah ini yaitu Nama, alamat, kota, provinsi, kodepos, nomer hp, dan email 
+
+
+
