@@ -9,8 +9,13 @@
 1. Buka file app.module.ts dan import modul material desain 
  **import{MatToolbarModule} from '@angular/material/toolbar';** //tambahan baru 
 dan
+
 ![1](https://user-images.githubusercontent.com/62318055/78798479-3e6ba300-79e3-11ea-8c17-a083d0cc432a.PNG)
+
 2. Kemudian, memasukkan komponen desain pada app.component.html
 
+![2](https://user-images.githubusercontent.com/62318055/78799099-ee411080-79e3-11ea-9207-2a771b1a82c7.PNG)
 
-
+**MEMBUAT DESAIN UI **
+**1. MEMBUAT TOOLBAR**
+1. Tambahkan CSS pada file app.component.css dengan kode berikut ini:
