@@ -67,4 +67,10 @@ untuk membuat data dengan kode seperti dibawah ini yaitu Nama, alamat, kota, pro
 
 5. perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts
 
+![9](https://user-images.githubusercontent.com/62318055/78804979-0a947b80-79eb-11ea-887d-742820da8ae3.PNG)
+
+6. kemudian tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
+
+sehingga dialog penambahan alamat jika dicek hasilnya seperti dibawah ini.
+
 
