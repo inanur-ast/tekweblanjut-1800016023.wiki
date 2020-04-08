@@ -100,3 +100,10 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
 3. Selanjutnya, tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 
+![14](https://user-images.githubusercontent.com/62318055/78809028-81804300-79f0-11ea-8357-2aa7295fa626.PNG)
+
+4. Lalu, tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. result true tersebut berarti pengguna menyetujui untuk emnghapus datanya tanpa disengaja.
+
+
+
+
