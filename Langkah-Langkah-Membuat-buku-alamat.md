@@ -36,3 +36,7 @@ dan pada bagian import bawah tambahkan **MatButtonModule,**
 
 **### MEMBUAT CARD DAFTAR ALAMAT**
 1. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+
+![4](https://user-images.githubusercontent.com/62318055/78800821-19c4fa80-79e6-11ea-8d81-2ca11c0bddfd.PNG)
+
+
