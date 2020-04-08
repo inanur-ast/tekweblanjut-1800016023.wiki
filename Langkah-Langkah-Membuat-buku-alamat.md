@@ -84,3 +84,9 @@ sehingga dialog penambahan alamat jika dicek hasilnya seperti dibawah ini.
 3. kemudian tambahkan komponen **DetailAlamatComponent** pada **EntryComponents** dalam file app.module.ts. 
 4. selanjutnya, tambahkan detailAtlamat() pada file app.component.ts dan buat juga fungsi untuk membuka dialog.
 
+![11](https://user-images.githubusercontent.com/62318055/78806899-87c0f000-79ed-11ea-9e77-f1fc885fa729.PNG)
+
+5. kemudian panggil fungsi detaiAlamat() melalui tombol DETAIL pada list menu yang berada di app.component.html
+
+sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
+
