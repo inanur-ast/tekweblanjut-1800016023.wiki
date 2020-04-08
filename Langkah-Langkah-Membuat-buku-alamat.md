@@ -90,3 +90,9 @@ sehingga dialog penambahan alamat jika dicek hasilnya seperti dibawah ini.
 
 sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
+![12](https://user-images.githubusercontent.com/62318055/78807305-103f9080-79ee-11ea-9ac5-5b5e8d4625fd.PNG)
+
+### DIALOG KONFIRMASI HAPUS
+1. Ketikan perintah **ng g c dialog-konfirmasi**.
+2. Kemudian, tambahkan **DialogKonfirmasiComponent** pada atribut **entryComponents** pada file app.module.ts. Lalu, Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+
