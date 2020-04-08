@@ -96,3 +96,7 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 1. Ketikan perintah **ng g c dialog-konfirmasi**.
 2. Kemudian, tambahkan **DialogKonfirmasiComponent** pada atribut **entryComponents** pada file app.module.ts. Lalu, Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
 
+![13](https://user-images.githubusercontent.com/62318055/78808684-061e9180-79f0-11ea-8e8b-37c0345bc1e8.PNG)
+
+3. Selanjutnya, tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+
