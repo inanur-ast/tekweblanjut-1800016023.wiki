@@ -108,4 +108,6 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
 kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika ada keterangan "Menghapus data maka sudah berhasil. Jika dicek hasilnya seperti dibawah ini.
 
+![17](https://user-images.githubusercontent.com/62318055/78810189-39622000-79f2-11ea-9c8c-10f37759e367.PNG)
+
 
