@@ -50,3 +50,10 @@ untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah to
 **import{MatMenuModule} from '@angular/material/menu';**
 dan juga import bawah tambahkan **MatMenuModule,**
 2. Pada app.component.html tambahkan 
+
+![6](https://user-images.githubusercontent.com/62318055/78802770-64477680-79e8-11ea-96f5-8b5111ef0169.PNG)
+
+### DIALOG PENAMBAHAN ALAMAT
+1. Membahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts , seperti sebelumnya.
+2. kemudian membuat desain dialog baru melalui CMD, ketikkan perintah **ng generate component tambah-alamat**. lalu Perintah tersebut akan membuat beberapa file secara otomatis dapat di cek di src/app dan sistem Angular juga menambahkan kode baru pada app.module.ts
+3. selanjutnya tambahkan pada atribut EntryComponents yang ada pada app.module.ts.
