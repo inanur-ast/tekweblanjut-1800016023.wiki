@@ -157,5 +157,10 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 
 dan update juga pada file app.component.ts
 
+![28](https://user-images.githubusercontent.com/62318055/78906447-8ce37500-7aa9-11ea-8059-2e3ad52d89e9.PNG)
+
+6. Jalankan aplikasi angular, lalu cek pada console browser "ctrl+shift+i". 
+saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tapi malah **insert into table alamat** (nama table berbeda saat insert into pada sql nya). jika sudah berhasil maka hasilnya seperti ini.
+
 
 
