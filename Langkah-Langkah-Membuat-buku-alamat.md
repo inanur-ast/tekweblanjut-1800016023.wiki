@@ -170,4 +170,8 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 8. Sehingga secara otomatis data akan tampil pada list yang sudah dibuat menjadi seperti dibawah ini.
 
+![31](https://user-images.githubusercontent.com/62318055/78907824-6b838880-7aab-11ea-8a5a-c2efe2ecf5d3.PNG)
 
+### MENAMBAHKAN DATA BARU
+
+1. 
