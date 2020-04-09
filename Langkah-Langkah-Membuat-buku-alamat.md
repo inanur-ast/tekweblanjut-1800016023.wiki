@@ -124,5 +124,8 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 3. Kemudian, **MENGATUR KONEKSI HTTP**, aplikasi Angular agar terhubung dengan API Codeigniter. Langkah pertama dengan memasang modul HTTP pada app.module.ts dengan meng **'import HTTPCLIENTMODULE'**.
 4. Setelah itu membuat api service dengan ketikkan perintah pada cmd node.js **"ng g service api"** perintah tersebut akan menghasilkan 2 file. Buka api.service.ts kemudian buat kode seperti dibawah ini.
 
+![20](https://user-images.githubusercontent.com/62318055/78902119-87832c00-7aa3-11ea-8f2d-26bb20190aea.PNG)
 
-   
+5. Selanjutnya, memanggil data pada server melalui komponen app.component.ts dengan menambahkan kode Import ApiService dan tambahkan kode berikut.
+
+  
