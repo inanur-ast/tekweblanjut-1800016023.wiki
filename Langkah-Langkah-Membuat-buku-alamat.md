@@ -162,5 +162,7 @@ dan update juga pada file app.component.ts
 6. Jalankan aplikasi angular, lalu cek pada console browser "ctrl+shift+i". 
 saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tapi malah **insert into table alamat** (nama table berbeda saat insert into pada sql nya). jika sudah berhasil maka hasilnya seperti ini.
 
+![29](https://user-images.githubusercontent.com/62318055/78907014-4fcbb280-7aaa-11ea-8460-a1aabc868ff7.PNG)
 
+7. Selanjutnya, update file app.component.html
 
