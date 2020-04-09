@@ -144,4 +144,5 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 3. Setelah itu, masukkan data pada table dengan perintah 
 **INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');**
 
+![24](https://user-images.githubusercontent.com/62318055/78904453-bea70c80-7aa6-11ea-9811-4f2be625827a.PNG)
 
