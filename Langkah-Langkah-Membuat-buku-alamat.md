@@ -149,4 +149,8 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 
 4. Melakukan pengaturan koneksi database pada Codeigniter dengan membuka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah di buat.
 
+![26](https://user-images.githubusercontent.com/62318055/78904998-8d7b0c00-7aa7-11ea-98bb-3ba793835fae.PNG)
+
+5. Selanjutnya, **menampilkan data pada aplikasi angular**  langkah pertama dengan mengupdate file api.service.ts seperti dibawah ini.
+
 
