@@ -166,3 +166,8 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 7. Selanjutnya, update file app.component.html
 
+![30](https://user-images.githubusercontent.com/62318055/78907481-f57f2180-7aaa-11ea-9354-0e8ac31dec77.PNG)
+
+8. Sehingga secara otomatis data akan tampil pada list yang sudah dibuat menjadi seperti dibawah ini.
+
+
