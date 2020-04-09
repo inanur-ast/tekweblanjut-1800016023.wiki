@@ -114,3 +114,9 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 ![18](https://user-images.githubusercontent.com/62318055/78810179-36672f80-79f2-11ea-8226-a02d24eb9fb7.PNG)
 
 ### MEMBUAT API DENGAN MENGGUNAKAN CODEIGNITER
+
+1. Instalasi Code Igniter dengan download pada repositori github "https://github.com/faridsurya/restapi_codeigniter3" kemudain, Extract folder tersebut. Pastikan isi folder sesuai dengan di materinya.
+ 
+
+
+2. pindahkan isi dari folder tersebut ke folder xampp/htdocs dan ubah namanya menjadi rest-api.   
