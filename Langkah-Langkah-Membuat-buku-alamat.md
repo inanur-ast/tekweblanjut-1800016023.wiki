@@ -153,4 +153,9 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 
 5. Selanjutnya, **menampilkan data pada aplikasi angular**  langkah pertama dengan mengupdate file api.service.ts seperti dibawah ini.
 
+![27](https://user-images.githubusercontent.com/62318055/78905804-bb148500-7aa8-11ea-93dd-2da2964554ba.PNG)
+
+dan update juga pada file app.component.ts
+
+
 
