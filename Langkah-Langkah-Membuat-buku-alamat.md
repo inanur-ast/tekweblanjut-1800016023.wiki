@@ -117,6 +117,12 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 
 1. Instalasi Code Igniter dengan download pada repositori github "https://github.com/faridsurya/restapi_codeigniter3" kemudain, Extract folder tersebut. Pastikan isi folder sesuai dengan di materinya.
  
+![19](https://user-images.githubusercontent.com/62318055/78901041-f1023b00-7aa1-11ea-9df3-f10350f28341.PNG)
+
+2. pindahkan isi dari folder tersebut ke folder xampp/htdocs dan ubah namanya menjadi rest-api.
+
+3. Kemudian, **MENGATUR KONEKSI HTTP**, aplikasi Angular agar terhubung dengan API Codeigniter. Langkah pertama dengan memasang modul HTTP pada app.module.ts dengan meng **'import HTTPCLIENTMODULE'**.
+4. Setelah itu membuat api service dengan ketikkan perintah pada cmd node.js **"ng g service api"** perintah tersebut akan menghasilkan 2 file. Buka api.service.ts kemudian buat kode seperti dibawah ini.
 
 
-2. pindahkan isi dari folder tersebut ke folder xampp/htdocs dan ubah namanya menjadi rest-api.   
+   
