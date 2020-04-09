@@ -145,4 +145,8 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 **INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');**
 
 ![24](https://user-images.githubusercontent.com/62318055/78904453-bea70c80-7aa6-11ea-9811-4f2be625827a.PNG)
+![25](https://user-images.githubusercontent.com/62318055/78904459-c070d000-7aa6-11ea-9dd1-c816b320c40c.PNG)
+
+4. Melakukan pengaturan koneksi database pada Codeigniter dengan membuka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah di buat.
+
 
