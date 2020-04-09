@@ -128,4 +128,8 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 
 5. Selanjutnya, memanggil data pada server melalui komponen app.component.ts dengan menambahkan kode Import ApiService dan tambahkan kode berikut.
 
-  
+  ![21](https://user-images.githubusercontent.com/62318055/78902720-5ce5a300-7aa4-11ea-87df-7a3cc30911af.PNG)
+
+6. Jalankan aplikasi angular, lalu cek pada console browser "ctrl+shift+i" jika pada status ada keterangan "Ok" berarti sudah berhasil. 
+sebelumnya saya ada masalah karena pada saat check ada keterangan failed to reponse "http://localhost/rest-api/index.php/api/status." karena belum menghidupkan apache pada xampp.
+
