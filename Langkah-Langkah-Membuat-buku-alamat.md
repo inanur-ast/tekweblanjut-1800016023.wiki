@@ -133,3 +133,10 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 6. Jalankan aplikasi angular, lalu cek pada console browser "ctrl+shift+i" jika pada status ada keterangan "Ok" berarti sudah berhasil. 
 sebelumnya saya ada masalah karena pada saat check ada keterangan failed to reponse "http://localhost/rest-api/index.php/api/status." karena belum menghidupkan apache pada xampp.
 
+![22](https://user-images.githubusercontent.com/62318055/78903322-278d8500-7aa5-11ea-9b7e-09b3c67b815c.PNG)
+
+### MENAMPILKAN DATA SERVER
+1. Buka aplikasi phpmyadmin pada browser dengan alamat web **localhost/phpmyadmin**. 
+2. Setelah itu, buatlah database baru dengan nama buku_alamat  jika sudah lalu buat table **alamat** dan isikan datanya.
+
+
