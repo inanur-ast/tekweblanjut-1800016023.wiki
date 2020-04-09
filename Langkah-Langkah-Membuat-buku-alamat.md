@@ -137,6 +137,11 @@ sebelumnya saya ada masalah karena pada saat check ada keterangan failed to repo
 
 ### MENAMPILKAN DATA SERVER
 1. Buka aplikasi phpmyadmin pada browser dengan alamat web **localhost/phpmyadmin**. 
-2. Setelah itu, buatlah database baru dengan nama buku_alamat  jika sudah lalu buat table **alamat** dan isikan datanya.
+2. Kemudian, buatlah database baru dengan nama buku_alamat  jika sudah lalu buat table **alamat** dan isikan datanya.
+
+![23](https://user-images.githubusercontent.com/62318055/78903921-024d4680-7aa6-11ea-9870-5ff206d289ce.PNG)
+
+3. Setelah itu, masukkan data pada table dengan perintah 
+**INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');**
 
 
