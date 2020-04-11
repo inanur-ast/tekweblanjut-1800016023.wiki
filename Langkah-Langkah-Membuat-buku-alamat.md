@@ -174,4 +174,6 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ### MENAMBAHKAN DATA BARU
 
-1. 
+1. Pertama, membuka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini.
+
+
