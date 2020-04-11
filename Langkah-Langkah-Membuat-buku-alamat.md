@@ -196,6 +196,7 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian akan muncul data yang telah dibuat tadi sehingga hasilnya seperti dibawah ini.
 
+![37](https://user-images.githubusercontent.com/62318055/79046584-1034d000-7c3c-11ea-8918-d590a66f244a.PNG)
 
 ### MENAMPILKAN DATA
 
