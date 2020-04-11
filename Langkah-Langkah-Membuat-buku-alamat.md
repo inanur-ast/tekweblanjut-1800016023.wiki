@@ -190,5 +190,13 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ![35](https://user-images.githubusercontent.com/62318055/79045973-30629000-7c38-11ea-8137-aceb003db5d6.PNG)
 
-5. Setelah memperbaharui kode diatas dan mencoba untuk tambah alamat pada web saat disimpan  data baru tersebut belum masuk ke daftar alamat. Maka Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan perbaharui kode tersebut.
+5. **Membuat List Daftar Alamat Otomatis**, Setelah memperbaharui kode diatas dan mencoba untuk tambah alamat pada web saat disimpan  data baru tersebut belum masuk ke daftar alamat. Maka Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan perbaharui kode tersebut.
 
+![36](https://user-images.githubusercontent.com/62318055/79046095-eaf29280-7c38-11ea-969f-0e57eda966dd.PNG)
+
+hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian akan muncul data yang telah dibuat tadi sehingga hasilnya seperti dibawah ini.
+
+
+### MENAMPILKAN DATA
+
+1. 
