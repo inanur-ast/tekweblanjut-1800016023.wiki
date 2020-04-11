@@ -188,4 +188,7 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 4. Selanjutnya, tambahkan modul Form pada app.module.ts dan tambahkan kode berikut ini.
 
+![35](https://user-images.githubusercontent.com/62318055/79045973-30629000-7c38-11ea-8137-aceb003db5d6.PNG)
+
+5. Setelah memperbaharui kode diatas dan mencoba untuk tambah alamat pada web saat disimpan  data baru tersebut belum masuk ke daftar alamat. Maka Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan perbaharui kode tersebut.
 
