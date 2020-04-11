@@ -184,7 +184,7 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 3. Setelah itu, membuka file tambah-alamat.component.html dan tambahkan kode pada **<input matInput  [(ngModel)]="data.nama">** data.nama,alamat,nomer hp,kota,provinsi,kodepos,email. Tetapi, dalam penulisan tersebut harus disamakan dengan yang kita buat di php juga agar tidak ada error.
 
-![34](https://user-images.githubusercontent.com/62318055/79044128-9ac20300-7c2d-11ea-9fda-ba3a80f23a3f.PNG)
+
 
 4. Selanjutnya, tambahkan modul Form pada app.module.ts dan tambahkan kode berikut ini.
 
