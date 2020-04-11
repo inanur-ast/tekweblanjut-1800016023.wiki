@@ -176,4 +176,8 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 1. Pertama, membuka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini.
 
+![32](https://user-images.githubusercontent.com/62318055/79043607-5c771480-7c2a-11ea-9587-6f4f42df17fd.PNG)
+
+2. Kemudian, membuka file tambah-alamat.component.ts dan tambahkan kode dibawah ini.
+
 
