@@ -180,4 +180,8 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 2. Kemudian, membuka file tambah-alamat.component.ts dan tambahkan kode dibawah ini.
 
+![33](https://user-images.githubusercontent.com/62318055/79043681-d5766c00-7c2a-11ea-92ea-9d54d9c4970b.PNG)
+
+3. Setelah itu, membuka file tambah-alamat.component.html dan tambahkan kode pada **<input matInput  [(ngModel)]="data.nama">** data.nama,alamat,nomer hp,kota,provinsi,kodepos,email.
+
 
