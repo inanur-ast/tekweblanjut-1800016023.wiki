@@ -212,3 +212,7 @@ hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan mu
 
 3. Setelah itu, modifikasi kode pada file detail-alamat.component.ts.
 
+![40](https://user-images.githubusercontent.com/62318055/79070018-e0013600-7cfc-11ea-9776-fdc83c7ab337.PNG)
+
+
+4. 
