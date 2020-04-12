@@ -194,10 +194,12 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ![36](https://user-images.githubusercontent.com/62318055/79046095-eaf29280-7c38-11ea-969f-0e57eda966dd.PNG)
 
-hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian akan muncul data yang telah dibuat tadi sehingga hasilnya seperti dibawah ini.
+hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian saya menambahkan data baru dengan nama data "NOvika", kota "Yogyakarta", dsb. Setelah klik simpan maka data yang baru akan ditambahkan di list** Daftar Alamat**, sehingga hasilnya seperti dibawah ini.
 
 ![37](https://user-images.githubusercontent.com/62318055/79046584-1034d000-7c3c-11ea-8918-d590a66f244a.PNG)
 
 ### MENAMPILKAN DATA
 
-1. 
+   Tahap ini akan menampilkan detail data yang tersimpan. Pada tahap sebelumnya sudah membuat dialog untuk menampilkan data. Kemudian ditahap ini kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya.
+
+1. Tahap pertama, modifikasi kode pada tombol yang membuka dialog detail data pada file app.component.html. Dalam tanda kurung ditambahkan (item).
