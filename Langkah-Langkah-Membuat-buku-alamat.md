@@ -202,4 +202,10 @@ hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan mu
 
    Tahap ini akan menampilkan detail data yang tersimpan. Pada tahap sebelumnya sudah membuat dialog untuk menampilkan data. Kemudian ditahap ini kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya.
 
-1. Tahap pertama, modifikasi kode pada tombol yang membuka dialog detail data pada file app.component.html. Dalam tanda kurung ditambahkan (item).
+1. Tahap pertama, modifikasi kode pada tombol yang membuka dialog detail data pada file app.component.html. Dalam tanda kurung ditambahkan (item).Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
+
+![38](https://user-images.githubusercontent.com/62318055/79069836-8fd5a400-7cfb-11ea-9e14-ddfed15a79c1.PNG)
+
+2. Kemudian modifikasi kode DetailAlamat() pada file app.component.ts.
+
+ 
