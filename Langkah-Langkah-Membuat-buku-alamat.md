@@ -206,6 +206,9 @@ hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan mu
 
 ![38](https://user-images.githubusercontent.com/62318055/79069836-8fd5a400-7cfb-11ea-9e14-ddfed15a79c1.PNG)
 
-2. Kemudian modifikasi kode DetailAlamat() pada file app.component.ts.
+2. Kemudian, modifikasi kode DetailAlamat() pada file app.component.ts. 
 
- 
+ ![39](https://user-images.githubusercontent.com/62318055/79069915-1ee2bc00-7cfc-11ea-9539-8fe921004f0d.PNG)
+
+3. Setelah itu, modifikasi kode pada file detail-alamat.component.ts.
+
