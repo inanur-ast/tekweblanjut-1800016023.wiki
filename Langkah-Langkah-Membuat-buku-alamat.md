@@ -214,5 +214,6 @@ hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan mu
 
 ![40](https://user-images.githubusercontent.com/62318055/79070018-e0013600-7cfc-11ea-9776-fdc83c7ab337.PNG)
 
+Object **data : any **merupakan variabel yang dapat dibaca pada komponen HTML.
+4. Selanjutnya, modifikasi kode pada file detail-alamat.component.html yang sebelumnya adalah isian data berupa nama ,kota ,provinsi,dsb langsung kita isikan identisan didalamnya dan sekarang akan dimmodifikasi dengan menggunakan variabel cth : {{data.nama}}. {{data.nama}} tersebut akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 
-4. 
