@@ -246,5 +246,12 @@ Tampilan Edit data sebelum diubah.
 
 ![46](https://user-images.githubusercontent.com/62318055/79120614-83198480-7dbd-11ea-9b21-ef92de38c9e5.PNG)
 
-Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi 55874kemudian disimpan dan klik edit lagi maka akan berubah menjadi seperti dibawah ini kodepos berubah menjadi 55874.
+Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi 55874 kemudian, disimpan dan klik edit lagi maka akan berubah menjadi seperti dibawah ini kodepos berubah menjadi 55874.
 
+![47](https://user-images.githubusercontent.com/62318055/79120618-857bde80-7dbd-11ea-8fd4-02a7deebd69e.PNG)
+
+### MENGHAPUS DATA
+
+1. Untuk menambahkan fungsi penghapusan data, pertama modifikasi kode pada file app.component.ts.
+
+2. kemudian, pada file app.component.ts, lalu kode pada dialog konfirmasiHapus(item.id) sesuaikan dengan penulisan di app.component.ts dan juga pada api.service pastikan dalam penulisan parameter tersebut sama.
