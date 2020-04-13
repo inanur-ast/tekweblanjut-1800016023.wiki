@@ -270,6 +270,7 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
   Perintah tersebut akan menciptakan folder dist pada proyek Angular dan didalamnya berisi beberapa file. 
 2. Kemudian, pindahkan isi folder tersebut pada folder htdocs pada Xampp lalu, berikan nama folder pada htdocs tersebut adalah buku-alamat. 
 
-
+![52](https://user-images.githubusercontent.com/62318055/79124096-cd066880-7dc5-11ea-8763-68c4d77b0aa6.PNG)
 
 3. Setelah itu, akses melalui browser dengan alamat localhost/buku-alamat jika berhasil maka tampilan seperti dibawah ini dan ini adalah aplikasi angularnya yang telah disitribusikan ke web.
+
