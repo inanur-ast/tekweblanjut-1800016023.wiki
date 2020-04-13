@@ -116,7 +116,6 @@ waktu ingin menampilkan menghapus data diconsole ada kesalahan, keterangan mengh
 **<button mat-menu-item (click)="konfirmasiHapus()">Delete</button>**
 
 ### MEMBUAT API DENGAN MENGGUNAKAN CODEIGNITER
-
 1. Instalasi Code Igniter dengan download pada repositori github "https://github.com/faridsurya/restapi_codeigniter3" kemudain, Extract folder tersebut. Pastikan isi folder sesuai dengan di materinya.
  
 ![19](https://user-images.githubusercontent.com/62318055/78901041-f1023b00-7aa1-11ea-9df3-f10350f28341.PNG)
@@ -175,7 +174,6 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 ![31](https://user-images.githubusercontent.com/62318055/78907824-6b838880-7aab-11ea-8a5a-c2efe2ecf5d3.PNG)
 
 ### MENAMBAHKAN DATA BARU
-
 1. Pertama, membuka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini.
 
 ![32](https://user-images.githubusercontent.com/62318055/79043607-5c771480-7c2a-11ea-9587-6f4f42df17fd.PNG)
@@ -201,7 +199,6 @@ hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan mu
 ![37](https://user-images.githubusercontent.com/62318055/79046584-1034d000-7c3c-11ea-8918-d590a66f244a.PNG)
 
 ### MENAMPILKAN DATA
-
    Tahap ini akan menampilkan detail data yang tersimpan. Pada tahap sebelumnya sudah membuat dialog untuk menampilkan data. Kemudian ditahap ini kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya.
 
 1. Tahap pertama, modifikasi kode pada tombol yang membuka dialog detail data pada file app.component.html. Dalam tanda kurung ditambahkan (item).Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
@@ -252,12 +249,11 @@ Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi
 
 6. Sebelumnya terjadi kesalahan pada bagian ini karena pada file **api.service.ts** belum tambahkan fungsi **ubah data**. Jadi tambahkan dahulu fungsi ubah data sekalian juga fungsi untuk hapus yang dapat digunakan pada tahap selanjutnya yaitu **Menghapus Data** seperti dibawah ini.
 
-
+![50](https://user-images.githubusercontent.com/62318055/79122767-c1fe0900-7dc2-11ea-872b-822a02328629.PNG)
 
 dan pastikan dalam penulisan parameter pada file app.component.ts dan api.service.ts tersebut sama.
 
 ### MENGHAPUS DATA
-
 1. Untuk menambahkan fungsi penghapusan data, pertama modifikasi kode pada file app.component.ts.
 
 ![48](https://user-images.githubusercontent.com/62318055/79121926-a7c32b80-7dc0-11ea-93cd-cb120ccf717c.PNG)
@@ -265,3 +261,16 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 2. kemudian, pada file app.component.ts, lalu kode pada dialog konfirmasiHapus(item.id) sesuaikan dengan penulisan di app.component.ts dan juga pada api.service pastikan dalam penulisan parameter tersebut sama.
 
 ![49](https://user-images.githubusercontent.com/62318055/79121932-aabe1c00-7dc0-11ea-8d4a-7ac22f09b3f2.PNG)
+
+### MENDISTRIBUSIKAN KE WEB
+1. Tahap terakhir yaitu mendistribusikan project buku-alamat yang telah dibuat tersebut ke web. Dengan cara masuk ke cmd kemudian ketikkan perintah **ng build --base-href ./** dan tunggu sampai selesai.
+
+
+  Perintah tersebut akan menciptakan folder dist pada proyek Angular dan didalamnya berisi beberapa file. 
+
+
+2. Kemudian, pindahkan isi folder tersebut pada folder htdocs pada Xampp lalu, berikan nama folder pada htdocs tersebut adalah buku-alamat. 
+
+
+
+3. Setelah itu, akses melalui browser dengan alamat localhost/buku-alamat jika berhasil maka tampilan seperti dibawah ini dan ini adalah aplikasi angularnya yang telah disitribusikan ke web.
