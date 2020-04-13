@@ -290,10 +290,9 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 - git status
 
 ![56](https://user-images.githubusercontent.com/62318055/79125387-4c953700-7dc8-11ea-8fd9-9c3ae85e1469.PNG)
-
 - git commit -m "bukualamat"
 
-
+![57](https://user-images.githubusercontent.com/62318055/79125858-0b515700-7dc9-11ea-924a-fab1190b2b08.PNG)
 
 - git remote add origin https://github.com/inanur-ast/tekweblanjut-1800016023.git
 
