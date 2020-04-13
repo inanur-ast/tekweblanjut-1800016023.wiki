@@ -285,9 +285,11 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 
 - git add .
 
-
+![54](https://user-images.githubusercontent.com/62318055/79125360-443cfc00-7dc8-11ea-81cb-71383f05914b.PNG)
 
 - git status
+
+
 
 - git commit -m "bukualamat"
 
