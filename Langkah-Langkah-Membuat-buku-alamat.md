@@ -265,10 +265,9 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 ### MENDISTRIBUSIKAN KE WEB
 1. Tahap terakhir yaitu mendistribusikan project buku-alamat yang telah dibuat tersebut ke web. Dengan cara masuk ke cmd kemudian ketikkan perintah **ng build --base-href ./** dan tunggu sampai selesai.
 
+![51](https://user-images.githubusercontent.com/62318055/79124089-c8da4b00-7dc5-11ea-989f-36d2ff614414.PNG)
 
   Perintah tersebut akan menciptakan folder dist pada proyek Angular dan didalamnya berisi beberapa file. 
-
-
 2. Kemudian, pindahkan isi folder tersebut pada folder htdocs pada Xampp lalu, berikan nama folder pada htdocs tersebut adalah buku-alamat. 
 
 
