@@ -303,3 +303,4 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 jika ada keterangan "done" pada langkah ini maka project buku-alamat tersebut sudah ke push digithub dan untuk memastikan apakah sudah ke push atau belum dapat diperiksa pada alamat github kita.
 - Buka alamat github kemudian klik src - app.
 
+![60](https://user-images.githubusercontent.com/62318055/79126690-9c74fd80-7dca-11ea-9711-1b2adfbb0ae2.PNG)
