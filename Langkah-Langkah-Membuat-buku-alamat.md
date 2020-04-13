@@ -293,13 +293,10 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 - git commit -m "bukualamat"
 
 ![57](https://user-images.githubusercontent.com/62318055/79125858-0b515700-7dc9-11ea-924a-fab1190b2b08.PNG)
-
 - git remote add origin https://github.com/inanur-ast/tekweblanjut-1800016023.git
 
-
-
+![58](https://user-images.githubusercontent.com/62318055/79125891-173d1900-7dc9-11ea-95ea-d4b03c14d6ad.PNG)
 - git push -u origin master
-
 
 
 jika ada keterangan "done" pada langkah ini maka project buku-alamat tersebut sudah ke push digithub dan untuk memastikan apakah sudah ke push atau belum dapat diperiksa pada alamat github kita.
