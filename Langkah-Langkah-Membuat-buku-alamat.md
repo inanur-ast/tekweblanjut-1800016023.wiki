@@ -218,3 +218,7 @@ Object **data : any ** merupakan variabel yang dapat dibaca pada komponen HTML.
 4. Selanjutnya, modifikasi kode pada file detail-alamat.component.html yang sebelumnya adalah isian data berupa nama ,kota ,provinsi,dsb langsung kita isikan identisan didalamnya dan sekarang akan dimmodifikasi dengan menggunakan variabel cth : {{data.nama}}. {{data.nama}} tersebut akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 
 ![41](https://user-images.githubusercontent.com/62318055/79070116-b85e9d80-7cfd-11ea-8ff0-aaa17c9dc60c.PNG)
+
+### MEMPERBARUI DATA
+    Pada bagian ini hampir sama dengan penambahan data, perbedaanya bagian ini memiliki dua fungsi yaitu menambahkan data baru apabila data belum ada di list datfar alamat atau memperbarui data yang sudah ada /data sebelumnya.
+1. memodifikasi pada file app.component.html, pada bagian editAlamat tambahkan parameter **(editAlamat(item))** yang digunakan untuk membuka  dialog tombol **edit data**.
