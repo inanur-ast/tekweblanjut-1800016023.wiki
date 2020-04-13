@@ -227,4 +227,9 @@ Object **data : any ** merupakan variabel yang dapat dibaca pada komponen HTML.
 
 ![42](https://user-images.githubusercontent.com/62318055/79118919-52375080-7db9-11ea-9e1f-967a3254a82e.PNG)
 
-2. Kemudian, modifikasi kode pada file app.component.ts.
+2. Kemudian, modifikasi kode pada file app.component.ts. Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir.
+
+![43](https://user-images.githubusercontent.com/62318055/79119447-96772080-7dba-11ea-96dc-e7c5dce94daf.PNG)
+
+3. Setelah itu, modifikasi kode pada file tambah-alamat.component.ts menjadi seperti di bawah ini:
+
