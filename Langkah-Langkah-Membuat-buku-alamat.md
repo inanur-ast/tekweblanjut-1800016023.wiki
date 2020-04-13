@@ -244,6 +244,7 @@ Kondisional **if(data.id == undefined)** pada fungsi** simpan(data)** adalah unt
 5. Hasil dari fungsi tersebut seperti dibawah ini.
 Tampilan Edit data sebelum diubah.
 
-
+![46](https://user-images.githubusercontent.com/62318055/79120614-83198480-7dbd-11ea-9b21-ef92de38c9e5.PNG)
 
 Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi 55874kemudian disimpan dan klik edit lagi maka akan berubah menjadi seperti dibawah ini kodepos berubah menjadi 55874.
+
