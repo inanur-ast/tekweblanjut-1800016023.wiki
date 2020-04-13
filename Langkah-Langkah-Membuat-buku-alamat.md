@@ -298,5 +298,5 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 ![58](https://user-images.githubusercontent.com/62318055/79125891-173d1900-7dc9-11ea-95ea-d4b03c14d6ad.PNG)
 - git push -u origin master
 
-
+![59](https://user-images.githubusercontent.com/62318055/79125897-199f7300-7dc9-11ea-9771-b843b9b27302.PNG)
 jika ada keterangan "done" pada langkah ini maka project buku-alamat tersebut sudah ke push digithub dan untuk memastikan apakah sudah ke push atau belum dapat diperiksa pada alamat github kita.
