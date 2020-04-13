@@ -281,7 +281,11 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 2. kemudian akan muncul tampilan dari cmd gitbash, ketikan perintah berikut :
 - git init
 
+![55](https://user-images.githubusercontent.com/62318055/79125391-4d2dcd80-7dc8-11ea-988d-cbf32b171116.PNG)
+
 - git add .
+
+
 
 - git status
 
