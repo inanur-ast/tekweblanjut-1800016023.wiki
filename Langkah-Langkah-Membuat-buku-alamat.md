@@ -235,5 +235,15 @@ Object **data : any ** merupakan variabel yang dapat dibaca pada komponen HTML.
 
 ![44](https://user-images.githubusercontent.com/62318055/79119829-785df000-7dbb-11ea-851e-e61fa92e417e.PNG)
 
-4. modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yang sudah dijelaskan diatas tadi. Kondisional **if(data.id == undefined)** pada fungsi** simpan(data)** adalah untuk membedakan fungsi tambah baru atau pembaruan data. Jika variabel data tidak memiliki atribut id maka berarti formulir baru, jika memiliki id maka hanya akan memperbarui data tersebut jika ingin diubah. Oleh sebab itu perintah yang diberikan adalah perintah penambahan data baru.
+Kondisional **if(data.id == undefined)** pada fungsi** simpan(data)** adalah untuk membedakan fungsi tambah baru atau pembaruan data. Jika variabel data tidak memiliki atribut id maka berarti formulir baru, jika memiliki id maka hanya akan memperbarui data tersebut jika ingin diubah. Oleh sebab itu perintah yang diberikan adalah perintah penambahan data baru.
 
+4. modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yang sudah dijelaskan diatas tadi. 
+
+![45](https://user-images.githubusercontent.com/62318055/79120242-a7289600-7dbc-11ea-9912-abac2812d342.PNG)
+
+5. Hasil dari fungsi tersebut seperti dibawah ini.
+Tampilan Edit data sebelum diubah.
+
+
+
+Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi 55874kemudian disimpan dan klik edit lagi maka akan berubah menjadi seperti dibawah ini kodepos berubah menjadi 55874.
