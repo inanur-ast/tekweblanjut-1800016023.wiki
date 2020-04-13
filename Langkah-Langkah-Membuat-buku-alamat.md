@@ -241,7 +241,7 @@ Kondisional **if(data.id == undefined)** pada fungsi** simpan(data)** adalah unt
 
 ![45](https://user-images.githubusercontent.com/62318055/79120242-a7289600-7dbc-11ea-9912-abac2812d342.PNG)
 
-5. Hasil dari fungsi tersebut seperti dibawah ini.
+6. Hasil dari fungsi tersebut seperti dibawah ini.
 Tampilan Edit data sebelum diubah.
 
 ![46](https://user-images.githubusercontent.com/62318055/79120614-83198480-7dbd-11ea-9b21-ef92de38c9e5.PNG)
@@ -249,6 +249,12 @@ Tampilan Edit data sebelum diubah.
 Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi 55874 kemudian, disimpan dan klik edit lagi maka akan berubah menjadi seperti dibawah ini kodepos berubah menjadi 55874.
 
 ![47](https://user-images.githubusercontent.com/62318055/79120618-857bde80-7dbd-11ea-8fd4-02a7deebd69e.PNG)
+
+6. Sebelumnya terjadi kesalahan pada bagian ini karena pada file **api.service.ts** belum tambahkan fungsi **ubah data**. Jadi tambahkan dahulu fungsi ubah data sekalian juga fungsi untuk hapus yang dapat digunakan pada tahap selanjutnya yaitu **Menghapus Data** seperti dibawah ini.
+
+
+
+dan pastikan dalam penulisan parameter pada file app.component.ts dan api.service.ts tersebut sama.
 
 ### MENGHAPUS DATA
 
@@ -258,3 +264,4 @@ Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi
 
 2. kemudian, pada file app.component.ts, lalu kode pada dialog konfirmasiHapus(item.id) sesuaikan dengan penulisan di app.component.ts dan juga pada api.service pastikan dalam penulisan parameter tersebut sama.
 
+![49](https://user-images.githubusercontent.com/62318055/79121932-aabe1c00-7dc0-11ea-8d4a-7ac22f09b3f2.PNG)
