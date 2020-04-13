@@ -102,7 +102,7 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
 ![14](https://user-images.githubusercontent.com/62318055/78809028-81804300-79f0-11ea-8357-2aa7295fa626.PNG)
 
-4. Lalu, tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. result true tersebut berarti pengguna menyetujui untuk emnghapus datanya tanpa disengaja.
+4. Lalu, tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. result true tersebut berarti pengguna menyetujui untuk menghapus datanya tanpa disengaja.
 
 ![16](https://user-images.githubusercontent.com/62318055/78809465-28fd7580-79f1-11ea-82d5-f81a6a6e6301.PNG)
 
@@ -112,6 +112,8 @@ kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika 
 
 
 ![18](https://user-images.githubusercontent.com/62318055/78810179-36672f80-79f2-11ea-8226-a02d24eb9fb7.PNG)
+waktu ingin menampilkan menghapus data diconsole ada kesalahan, keterangan menghapus data diconsole tidak muncul karena pada bagian app.component.html pada bagian **delete** tidak ada dialog konfirmasiHapus() sehingga  perlu ditambahkan. 
+**<button mat-menu-item (click)="konfirmasiHapus()">Delete</button>**
 
 ### MEMBUAT API DENGAN MENGGUNAKAN CODEIGNITER
 
@@ -221,4 +223,8 @@ Object **data : any ** merupakan variabel yang dapat dibaca pada komponen HTML.
 
 ### MEMPERBARUI DATA
     Pada bagian ini hampir sama dengan penambahan data, perbedaanya bagian ini memiliki dua fungsi yaitu menambahkan data baru apabila data belum ada di list datfar alamat atau memperbarui data yang sudah ada /data sebelumnya.
-1. memodifikasi pada file app.component.html, pada bagian editAlamat tambahkan parameter **(editAlamat(item))** yang digunakan untuk membuka  dialog tombol **edit data**.
+1. memodifikasi kode pada file app.component.html, pada bagian editAlamat tambahkan parameter **(editAlamat(item))** yang digunakan untuk membuka  dialog tombol **edit data**.
+
+![42](https://user-images.githubusercontent.com/62318055/79118919-52375080-7db9-11ea-9e1f-967a3254a82e.PNG)
+
+2. Kemudian, modifikasi kode pada file app.component.ts.
