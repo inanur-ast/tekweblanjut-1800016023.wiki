@@ -274,3 +274,21 @@ dan pastikan dalam penulisan parameter pada file app.component.ts dan api.servic
 
 3. Setelah itu, akses melalui browser dengan alamat localhost/buku-alamat jika berhasil maka tampilan seperti dibawah ini dan ini adalah aplikasi angularnya yang telah disitribusikan ke web.
 
+![53](https://user-images.githubusercontent.com/62318055/79124101-ced02c00-7dc5-11ea-8cc6-43f63bff8226.PNG)
+
+### Cara Upload Project buku-alamat ke github
+1. Buka file project buku-alamat tersebut, kemudian klik kanan pilih **gitbash here**.
+2. kemudian akan muncul tampilan dari cmd gitbash, ketikan perintah berikut :
+- git init
+
+- git add .
+
+- git status
+
+- git commit -m "bukualamat"
+
+- git remote add origin https://github.com/inanur-ast/tekweblanjut-1800016023.git
+
+- git push -u origin master
+
+jika ada keterangan "done" pada langkah ini maka project buku-alamat tersebut sudah ke push digithub dan untuk memastikan apakah sudah ke push atau belum dapat diperiksa pada alamat github kita.
