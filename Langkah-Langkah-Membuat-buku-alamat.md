@@ -254,4 +254,7 @@ Sebelumnya pada data diatas bagian kodepos adalah 55872 akan diubah/edit menjadi
 
 1. Untuk menambahkan fungsi penghapusan data, pertama modifikasi kode pada file app.component.ts.
 
+![48](https://user-images.githubusercontent.com/62318055/79121926-a7c32b80-7dc0-11ea-93cd-cb120ccf717c.PNG)
+
 2. kemudian, pada file app.component.ts, lalu kode pada dialog konfirmasiHapus(item.id) sesuaikan dengan penulisan di app.component.ts dan juga pada api.service pastikan dalam penulisan parameter tersebut sama.
+
