@@ -169,7 +169,7 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ![30](https://user-images.githubusercontent.com/62318055/78907481-f57f2180-7aaa-11ea-9354-0e8ac31dec77.PNG)
 
-8. Sehingga secara otomatis data akan tampil pada list yang sudah dibuat menjadi seperti dibawah ini.
+8. Sehingga secara otomatis database yang telah dibuat di phpmyadmin akan tampil pada list Daftar Alamat, jika kita membuat 2(dua) database maka juga akan muncul 2(dua) data di daftar alamat tersebut. Pada tampilan dibawah ini terdapat 2 (dua) data karena saya membuat 2 database yaitu Hasanudin dan Ina Nur Astuti.
 
 ![31](https://user-images.githubusercontent.com/62318055/78907824-6b838880-7aab-11ea-8a5a-c2efe2ecf5d3.PNG)
 
