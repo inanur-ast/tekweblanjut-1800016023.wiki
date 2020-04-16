@@ -165,11 +165,15 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ![29](https://user-images.githubusercontent.com/62318055/78907014-4fcbb280-7aaa-11ea-8460-a1aabc868ff7.PNG)
 
-7. Selanjutnya, update file app.component.html
+7. Lalu, update file app.component.html
 
 ![30](https://user-images.githubusercontent.com/62318055/78907481-f57f2180-7aaa-11ea-9354-0e8ac31dec77.PNG)
 
-8. Sehingga secara otomatis database yang telah dibuat di phpmyadmin akan tampil pada list Daftar Alamat, jika kita membuat 2(dua) database maka juga akan muncul 2(dua) data di daftar alamat tersebut. Pada tampilan dibawah ini terdapat 2 (dua) data karena saya membuat 2 database yaitu Hasanudin dan Ina Nur Astuti.
+8. Selanjutnya, saya mencoba menambahkan data baru pada database di phpmyadmin dengan nama "Ina Nur Astuti".
+
+![61](https://user-images.githubusercontent.com/62318055/79406516-88dfb780-7fc1-11ea-99a9-c31406af5c92.PNG)
+
+9. Sehingga secara otomatis database yang telah dibuat di phpmyadmin akan tampil pada list Daftar Alamat, jika kita membuat 2(dua) database maka juga akan muncul 2(dua) data di daftar alamat tersebut. Pada tampilan dibawah ini terdapat 2 (dua) data karena saya membuat 2 database yaitu Hasanudin dan Ina Nur Astuti.
 
 ![31](https://user-images.githubusercontent.com/62318055/78907824-6b838880-7aab-11ea-8a5a-c2efe2ecf5d3.PNG)
 
