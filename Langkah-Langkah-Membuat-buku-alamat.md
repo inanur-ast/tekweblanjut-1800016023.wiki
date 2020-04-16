@@ -106,7 +106,7 @@ sehingga dialog Detail Alamat jika dicek hasilnya seperti dibawah ini.
 
 ![16](https://user-images.githubusercontent.com/62318055/78809465-28fd7580-79f1-11ea-82d5-f81a6a6e6301.PNG)
 
-kemudian cek hasilnya pada browser "ctr+shift+i) untuk masuk pada console, jika ada keterangan "Menghapus data maka sudah berhasil. Jika dicek hasilnya seperti dibawah ini.
+kemudian cek hasilnya pada browser (ctr+shift+i) untuk masuk pada console, jika ada keterangan **Menghapus data** maka sudah berhasil. Jika dicek hasilnya seperti dibawah ini.
 
 ![17](https://user-images.githubusercontent.com/62318055/78810189-39622000-79f2-11ea-9c8c-10f37759e367.PNG)
 
@@ -194,7 +194,7 @@ saat menjalankan ini terdapat error karena seharusnya **insert into alamat** tap
 
 ![36](https://user-images.githubusercontent.com/62318055/79046095-eaf29280-7c38-11ea-969f-0e57eda966dd.PNG)
 
-hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian saya menambahkan data baru dengan nama data "NOvika", kota "Yogyakarta", dsb. Setelah klik simpan maka data yang baru akan ditambahkan di list** Daftar Alamat**, sehingga hasilnya seperti dibawah ini.
+hasilnya browser akan refresh dengan otomatis dan data yang telah dibuat akan muncul sebelumya hanya ada 2 data kemudian saya menambahkan data baru dengan nama "Novika", kota "Gunungkidul", dsb. Setelah klik simpan maka data yang baru akan ditambahkan di list** Daftar Alamat**, sehingga hasilnya seperti dibawah ini.
 
 ![37](https://user-images.githubusercontent.com/62318055/79046584-1034d000-7c3c-11ea-8918-d590a66f244a.PNG)
 
